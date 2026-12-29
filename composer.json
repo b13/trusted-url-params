@@ -3,6 +3,12 @@
 	"description": "TYPO3 Extension to ensure that only safe queryParams from TYPO3s Routing are added to generated links",
 	"license": "GPL-2.0-or-later",
 	"type": "typo3-cms-extension",
+	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=trusted-url-params",
+	"support": {
+		"docs": "https://github.com/b13/trusted-url-params#readme",
+		"issues": "https://github.com/b13/trusted-url-params/issues",
+		"source": "https://github.com/b13/trusted-url-params"
+	},
 	"require": {
 		"php": "^7.2 || ^8.0",
 		"typo3/cms-core": "^9.5.16 || ^10.0 || ^11.0 || ^12.0 || ^13.0"
